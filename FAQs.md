@@ -1,5 +1,3 @@
-# FAQs
-
 #### What is the Azure Naming Tool?
 The Azure Naming Tool is a web application that allows you to generate unique names for Azure resources. It is a free, open-source tool that is available on GitHub.  
 
