@@ -1,5 +1,5 @@
-# Run as a Stand-Alone Site
-* [Choosing an Installation Option](/docs/INSTALLATION.md)
+
+* [Choosing an Installation Option](/mspnp/AzureNamingTool/wiki/Installation)
 * [Overview]($overview)
 * [Steps](#steps)
 
