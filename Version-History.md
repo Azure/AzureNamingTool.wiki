@@ -1,30 +1,33 @@
+## 2023 - July
+- [v3.0.0](/mspnp/AzureNamingTool/wiki/v3.0.0)
+
 ## 2023 - June
-- [Version 2.8.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-280)
+- [v2.8.0](/mspnp/AzureNamingTool/wiki/v2.8.0)
 
 ## 2023 - April
-- [Version 2.7.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-270)
-- [Version 2.6.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-260)
+- [v2.7.0](/mspnp/AzureNamingTool/wiki/v2.7.0)
+- [v2.6.0](/mspnp/AzureNamingTool/wiki/v2.6.0)
 
 ## 2023 - February
-- [Version 2.5.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-250)
+- [v2.5.0](/mspnp/AzureNamingTool/wiki/v2.50)
 
 ## 2023 - January
-- [Version 2.4.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-240)
+- [v2.4.0](/mspnp/AzureNamingTool/wiki/v2.4.0)
 
 ## 2022 - December
-- [Version 2.3.2](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-232)
+- [v2.3.2](/mspnp/AzureNamingTool/wiki/v2.3.2)
 
 ## 2022 - November
-- [Version 2.3.1](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-231)
+- [v2.3.1](/mspnp/AzureNamingTool/wiki/v2.3.1)
 
 ## 2022 - October
-- [Version 2.3.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-230)
+- [v2.3.0](/mspnp/AzureNamingTool/wiki/v2.3.0)
 
 ## 2022 - September
-- [Version 2.2.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-220)
+- [v2.2.0](/mspnp/AzureNamingTool/wiki/v2.2.0)
 
 ## 2022 - August
-- [Version 2.1.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-210)
+- [v2.1.0](/mspnp/AzureNamingTool/wiki/v2.1.0)
 
 ## 2022 - June
-- [Version 2.0.0](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive#version-200)
+- [v2.0.0](/mspnp/AzureNamingTool/wiki/v2.0.0)
