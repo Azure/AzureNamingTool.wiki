@@ -1,5 +1,3 @@
-# Using the API
-
 [Overview](#overview)
 
 [How to use the API](#how-to-use-the-api)
