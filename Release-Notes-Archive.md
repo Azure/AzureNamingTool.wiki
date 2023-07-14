@@ -1,5 +1,3 @@
-# Azure Naming Tool v2 - Release Notes Archive
-
 - [Version 3.0.0 (Current)](/mspnp/AzureNamingTool/wiki/Release-Notes)
 - [Version 2.8.0](#version-270)
 - [Version 2.7.0](#version-270)
