@@ -10,6 +10,7 @@
 - Redesigned Generate page with new functionality
 - Added auto-complete to Generate page
 - Updated Generate page messaging
+- Migrated documentation to GitHub wiki
 - Updated Release Notes
 
 ### Bug fixes
