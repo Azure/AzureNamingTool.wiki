@@ -1,6 +1,5 @@
-# Run as an Azure Container App
 
-* [Choosing an Installation Option](/docs/INSTALLATION.md)
+* [Choosing an Installation Option](/mspnp/AzureNamingTool/wiki/Installation)
 * [Overview]($overview)
 * [Steps](#steps)
 <br />
