@@ -1,6 +1,6 @@
 * [Overview](/mspnp/AzureNamingTool/wiki/Overview)  
 * [Installation](/mspnp/AzureNamingTool/wiki/Installation)  
-   * [Installation - Run as a Docker Image](mspnp/AzureNamingTool/wiki/Installation-‐-Run-as-a-Docker-Image)
+   * [Installation - Run as a Docker Image](/mspnp/AzureNamingTool/wiki/Installation-‐-Run-as-a-Docker-Image)
 * [Updating](/mspnp/AzureNamingTool/wiki/Updating)  
 * [Using the API](/mspnp/AzureNamingTool/wiki/Using-the-API)  
 * [Release Notes](/mspnp/AzureNamingTool/RELEASENOTES.md)  
