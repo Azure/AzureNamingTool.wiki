@@ -1,5 +1,4 @@
-#  Run as a Docker Image
-* [Choosing an Installation Option](/docs/INSTALLATION.md)
+* [Choosing an Installation Option](/mspnp/AzureNamingTool/wiki/Installation)
 * [Overview]($overview)
 * [Steps](#steps)
 
