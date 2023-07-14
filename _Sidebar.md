@@ -1,6 +1,5 @@
 * [Home](/mspnp/AzureNamingTool/wiki/Home)  
 * [Release Notes](/mspnp/AzureNamingTool/wiki/Release-Notes)  
-   * [Release Notes Archive](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive)
    * [V3.0.0 Migration Guide](/mspnp/AzureNamingTool/wiki/v3.0.0-Repository-Migration-Instructions)
 * [Installation](/mspnp/AzureNamingTool/wiki/Installation)  
    * [Run as an Azure Web App Using GitHub Action](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Web-App-Using-GitHub-Action)
