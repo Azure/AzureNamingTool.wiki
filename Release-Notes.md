@@ -1,20 +1,12 @@
-## Version 3.0.0 (current)
-
-### IMPORTANT NOTES
-- The Azure Naming Tool has moved to a new GitHub repo! This change allows us more frequent updates, enhanced features, and the ability to request new features and report bugs. [**View the Azure Naming Tool V3 Migration Guide**](/mspnp/AzureNamingTool/wiki/v3.0.0-Repository-Migration-Instructions).
-
-### Features
-- Migrated project to new GitHub repo
-- Updated project documentation/guides
-- Added ValidateName function to API
-- Redesigned Generate page with new functionality
-- Added auto-complete to Generate page
-- Updated Generate page messaging
-- Migrated documentation to GitHub wiki
-- Updated Release Notes
-
-### Bug fixes
-- Refactored code for performance/maintainability
-- Resolved VS compilation warnings
-
-[RELEASE NOTES ARCHIVE](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive)
+- [Version 3.0.0 (Current)](/mspnp/AzureNamingTool/wiki/v3.0.0)
+- [Version 2.8.0](/mspnp/AzureNamingTool/wiki/v2.8.0)
+- [Version 2.7.0](/mspnp/AzureNamingTool/wiki/v2.7.0)
+- [Version 2.6.0](/mspnp/AzureNamingTool/wiki/v2.6.0)
+- [Version 2.5.0](/mspnp/AzureNamingTool/wiki/v2.5.0)
+- [Version 2.4.0](/mspnp/AzureNamingTool/wiki/v2.4.0)
+- [Version 2.3.2](/mspnp/AzureNamingTool/wiki/v2.3.2)
+- [Version 2.3.1](/mspnp/AzureNamingTool/wiki/v2.3.1)
+- [Version 2.3.0](/mspnp/AzureNamingTool/wiki/v2.3.0)
+- [Version 2.2.0](/mspnp/AzureNamingTool/wiki/v2.2.0)
+- [Version 2.1.0](/mspnp/AzureNamingTool/wiki/v2.1.0)
+- [Version 2.0.0](/mspnp/AzureNamingTool/wiki/v2.0.0)
