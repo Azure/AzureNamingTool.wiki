@@ -17,4 +17,4 @@
 - Refactored code for performance/maintainability
 - Resolved VS compilation warnings
 
-[RELEASE NOTES ARCHIVE](/docs/RELEASENOTESARCHIVE.md)
+[RELEASE NOTES ARCHIVE](/mspnp/AzureNamingTool/wiki/Release-Notes-Archive)
