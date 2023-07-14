@@ -1,5 +1,3 @@
-# Contributors
-
 Since the tool's inception, several people have contributed to the tool through several internal Microsoft hackathons and in their spare time. Here are their names in alphabetical order:
 
 - [Adi Biton](https://github.com/adibiton)
