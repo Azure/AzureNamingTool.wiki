@@ -1,5 +1,3 @@
-# Release Notes
-
 ## Version 3.0.0 (current)
 
 ### IMPORTANT NOTES
