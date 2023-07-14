@@ -40,12 +40,12 @@ docker build -t azurenamingtool .
 10. Build and publish your image to the Azure Container Registry: [Microsoft Docs reference](https://docs.microsoft.com/azure/container-registry/container-registry-get-started-docker-cli?tabs=azure-cli)
 11. Create an Azure Files file share for persistent storage: [Microsoft Docs reference](https://docs.microsoft.com/azure/storage/files/storage-how-to-create-file-share?tabs=azure-portal)
   
-  ![FileShare](/wwwroot/Screenshots/FileShare.png)
+  ![FileShare](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/FileShare.png)
 
 12. Create an Azure App Service - Web App: [Microsoft Docs reference](https://docs.microsoft.com/azure/app-service/quickstart-custom-container?tabs=dotnet&pivots=container-linux)
 13. Mount the file share as local storage for the Azure App Service: [Microsoft Docs reference](https://docs.microsoft.com/azure/app-service/configure-connect-to-azure-storage?tabs=portal&pivots=container-linux)
   
-  ![MountStorage](/wwwroot/Screenshots/MountStorage.png)
+  ![MountStorage](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/MountStorage.png)
 
 14. Deploy the image from the Azure Container Registry to the Azure App Service: [Microsoft Docs reference](https://docs.microsoft.com/azure/app-service/deploy-ci-cd-custom-container?tabs=acr&pivots=container-linux)
 15. Access the site using your Azure App Service URL.
