@@ -1,4 +1,4 @@
-* [Overview](/mspnp/AzureNamingTool/wiki/Overview)  
+* [Home](/mspnp/AzureNamingTool/wiki/Home)  
 * [Installation](/mspnp/AzureNamingTool/wiki/Installation)  
    * [Run as an Azure Web App Using GitHub Action](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Web-App-Using-GitHub-Action)
    * [Run as a Docker Image](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-Image)
