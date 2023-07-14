@@ -15,19 +15,19 @@ There is no cost to install and use the Azure Naming Tool. Your only costs will 
 
 
 #### How do I install the tool?
-You can find instructions on how to install the tool [here](INSTALLATION.md).
+You can find instructions on how to install the tool [here](/mspnp/AzureNamingTool/wiki/Installation).
 
 
 #### How do I update the tool?
-The Azure Naming Tool will be updated periodically with new features and bug fixes. You can find instructions on how to update your installation [here](UPDATING.md). 
+The Azure Naming Tool will be updated periodically with new features and bug fixes. You can find instructions on how to update your installation [here](/mspnp/AzureNamingTool/wiki/Updating). 
 
 
 #### How do I backup/restore my configuration?
-To help with migrations and recovery, the Azure Naming Tool features the ability to back up and restore your configuration. You can find instructions on how to backup/restore your configuration [here](UPDATING.md).
+To help with migrations and recovery, the Azure Naming Tool features the ability to back up and restore your configuration. You can find instructions on how to backup/restore your configuration [here](/mspnp/AzureNamingTool/wiki/Updating).
 
 
 #### How do I use the API?
-The Azure Naming Tool features an API that exposes all aspects of the functionality. Each API requires an API Key, along with the respective data. You can find details on using the API [here](USINGTHEAPI.md).
+The Azure Naming Tool features an API that exposes all aspects of the functionality. Each API requires an API Key, along with the respective data. You can find details on using the API [here](/mspnp/AzureNamingTool/wiki/Using-The-API).
 
 
 #### Are there videos on the tool?
