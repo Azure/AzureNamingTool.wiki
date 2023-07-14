@@ -1,5 +1,3 @@
-# Version History
-
 ## 2023 - June
 - [Version 2.8.0 (Current)](/RELEASENOTES.md)
 
