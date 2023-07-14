@@ -9,7 +9,7 @@
 - [v2.6.0](/mspnp/AzureNamingTool/wiki/v2.6.0)
 
 ## 2023 - February
-- [v2.5.0](/mspnp/AzureNamingTool/wiki/v2.50)
+- [v2.5.0](/mspnp/AzureNamingTool/wiki/v2.5.0)
 
 ## 2023 - January
 - [v2.4.0](/mspnp/AzureNamingTool/wiki/v2.4.0)
