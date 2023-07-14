@@ -4,7 +4,7 @@ The Azure Naming Tool was designed to be deployed in nearly any environment. Thi
 > <br />**NOTE:**<br />
 > The Azure Naming Tool requires persistent storage for the configuration files when run as a container. The following processes will explain how to create this volume in your respective environment. All configuration JSON files will be stored in the volume to ensure the configuration is persisted.<br /><br />
   
-* [**Run as an Azure Web App Using GitHub Action**](/docs/INSTALLATION-RUN-AS-AN-AZURE-WEB-APP-USING-GITHUB-ACTION.md) - **RECOMMENDED OPTION**
+* [**Run as an Azure Web App Using GitHub Action**](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Web-App-Using-GitHub-Action) - **RECOMMENDED OPTION**
   * App Service running a .NET application
   * Ideal for fastest deployment
   * Requires an Azure Web App
@@ -13,32 +13,32 @@ The Azure Naming Tool was designed to be deployed in nearly any environment. Thi
   * Integrated for continuous deployment from GitHub
 <br /><br />
 
-* [**Run as a Docker image**](/docs/INSTALLATION-RUN-AS-A-DOCKER-IMAGE.md)
+* [**Run as a Docker image**](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-Image)
   * Ideal for local deployments
   * Requires a Docker Engine environment
   * Requires a storage volume mount
 <br /><br />
 
-* [**Run as a Docker image with podman**](/docs/INSTALLATION-RUN-AS-A-DOCKER-IMAGE-WITH-PODMAN.md)
+* [**Run as a Docker image with podman**](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-image-with-podman)
   * Ideal for local deployments
   * Requires a Podman environment
   * Requires a storage volume mount
 <br /><br />
 
-* [**Run as a Web App for Containers**](/docs/INSTALLATION-RUN-AS-A-WEB-APP-FOR-CONTAINERS.md)
+* [**Run as a Web App for Containers**](/mspnp/AzureNamingTool/wiki/Run-as-a-Web-App-for-Containers)
   * App Service running a container
   * Ideal for single container installations
   * Requires an Azure App Service
   * Requires an Azure Files file share for persistent storage
 <br /><br />
 
-* [**Run as an Azure Container App**](/docs/INSTALLATION-RUN-AS-AN-AZURE-CONTAINER-APP.md)
+* [**Run as an Azure Container App**](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Container-App)
   * Ideal for multiple container installations (integration with other containers, services, etc.)
   * Requires an Azure Container App
   * Requires an Azure Files file share for persistent storage
 <br /><br />
 
-* [**Run as a Stand-Alone Site**](/docs/INSTALLATION-RUN-AS-A-STAND-ALONE-SITE.md)
+* [**Run as a Stand-Alone Site**](/mspnp/AzureNamingTool/wiki/Run-as-a-Stand‐Alone-Site)
   * Ideal for legacy deployments
   * Requires a web server (IIS, Apache, etc.)
   * Requires building/publshing the .NET Core application
