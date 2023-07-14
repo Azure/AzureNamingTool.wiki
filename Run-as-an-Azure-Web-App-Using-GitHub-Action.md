@@ -1,6 +1,5 @@
-# Run as an Azure Web App Using GitHub Action (App Service running a .NET application)
 
-* [Choosing an Installation Option](/docs/INSTALLATION.md)
+* [Choosing an Installation Option](/mspnp/AzureNamingTool/wiki/Installation)
 * [Overview]($overview)
 * [Steps](#steps)
 
