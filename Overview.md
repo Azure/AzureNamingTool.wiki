@@ -47,7 +47,7 @@ The Azure Naming Tool is a .NET 6 Blazor application with a RESTful API. The UI 
 
 ## Installation
 
-[Choosing an Installation Option](/docs/INSTALLATION.md)
+[Choosing an Installation Option]/mspnp/AzureNamingTool/wiki/Installation)
 
 ## Important Notes
 
