@@ -1,6 +1,6 @@
 * [Overview](/mspnp/AzureNamingTool/wiki/Overview)  
 * [Installation](/mspnp/AzureNamingTool/wiki/Installation)  
-   * [Run as an Azure Web App Using GitHub Action (App Service running a .NET application)](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Web-App-Using-GitHub-Action-(App-Service-running-a-.NET-application))
+   * [Run as an Azure Web App Using GitHub Action (App Service running a .NET application)](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Web-App-Using-GitHub-Action)
    * [Run as a Docker Image](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-Image)
    * [Run as a Docker image with podman](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-image-with-podman)
    * [Run as a Web App for Containers](/mspnp/AzureNamingTool/wiki/Run-as-a-Web-App-for-Containers)
