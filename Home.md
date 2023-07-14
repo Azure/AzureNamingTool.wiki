@@ -1,5 +1,3 @@
-# Azure Naming Tool
-
 <img src="/mspnp/AzureNamingTool/blob/main/wwwroot/images/AzureNamingToolLogo.png?raw=true" alt="Image representing the Azure Naming Tool" title="Azure Naming Tool" height="150"/>
 
 >
