@@ -4,7 +4,7 @@
    * [Run as a Docker Image](/mspnp/AzureNamingTool/wiki/Installation-‐-Run-as-a-Docker-Image)
    * [Run as a Docker image with podman](/mspnp/AzureNamingTool/wiki/Installation-‐-Run-as-a-Docker-image-with-podman)
    * [Run as a Web App for Containers](/mspnp/AzureNamingTool/wiki/Run-as-a-Web-App-for-Containers)
-   * [Run as an Azure Container App](/mspnp/AzureNamingTool/wiki/Installation-‐-Run-as-an-Azure-Container-App)
+   * [Run as an Azure Container App](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Container-App)
    * [Run as a Stand-Alone Site](/mspnp/AzureNamingTool/wiki/Installation-‐-Run-as-a-Stand‐Alone-Site)
 * [Updating](/mspnp/AzureNamingTool/wiki/Updating)  
 * [Using the API](/mspnp/AzureNamingTool/wiki/Using-the-API)  
