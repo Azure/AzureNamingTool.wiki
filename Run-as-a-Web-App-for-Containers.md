@@ -1,6 +1,5 @@
-# Run as a Web App for Containers (App Service running a container)
 
-* [Choosing an Installation Option](/docs/INSTALLATION.md)
+* [Choosing an Installation Option](/mspnp/AzureNamingTool/wiki/Installation)
 * [Overview]($overview)
 * [Steps](#steps)
 <br />
