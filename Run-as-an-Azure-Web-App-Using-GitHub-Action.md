@@ -29,11 +29,11 @@ At a high level, this is the installation process:<br />
 5. Click the green **<>Code** button
 6. Click the **.github/workflows** link.
 
-  ![Run as Azure Web App 1](/wwwroot/Screenshots/RunAsWebApp1.png)
+  ![Run as Azure Web App 1](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/RunAsWebApp1.png)
 
 7. Click the **.deploy-azure-naming-tool-to-azure-webapps-dotnet-core.yml** link.
 
-  ![Run as Azure Web App 2](/wwwroot/Screenshots/RunAsWebApp2.png)
+  ![Run as Azure Web App 2](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/RunAsWebApp2.png)
 
 8. Review the instructions for creating the required GitHub secrets.
 
