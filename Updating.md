@@ -1,5 +1,3 @@
-# Updating
-
 [Overview](#overview)
 
 [Backup Settings](#backup-settings)
