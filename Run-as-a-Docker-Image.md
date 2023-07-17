@@ -4,10 +4,14 @@
 
 ## Overview
 This process will allow you to deploy the Azure Naming Tool using Docker in your local environment.
+
 ## Steps
 1. Scroll up to the top, left corner of this page.
 2. Click on the **AzureNamingTool** link to open the root of this repository.
-3. Click the green **<>Code** button and select **Download ZIP**.
+3. In the right mean, select the desired **Release**.
+> <br />**NOTE:**<br />
+> It is recommended to use the **Latest Stable Release**.<br /><br />
+4. Under Assets, select desired file.
 4. Open your Downloads folder using File Explorer.
 5. Extract the contents of the ZIP archive.
 
@@ -15,10 +19,10 @@ This process will allow you to deploy the Azure Naming Tool using Docker in your
 > Validate the project files extracted successfully and match the contents in the GitHub repository.<br /><br />
 
 6. Open a **Command Prompt**
-7. Change the directory to the **AzNamingTool** folder. For example:
+7. Change the directory to the **AzureNamingTool/src** folder. For example:
 
 ```cmd
-cd .\Downloads\AzureNamingTool
+cd .\Downloads\AzureNamingTool\src
 ```
 
 8. Run the following **Docker command** to build the image:
