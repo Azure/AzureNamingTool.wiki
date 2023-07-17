@@ -38,7 +38,7 @@ docker build -t azurenamingtool .
 10. Build and publish your image to the Azure Container Registry: [Microsoft Docs reference](https://docs.microsoft.com/azure/container-registry/container-registry-get-started-docker-cli?tabs=azure-cli)
 11. Create an Azure Files file share for persistent storage: [Microsoft Docs reference](https://docs.microsoft.com/azure/storage/files/storage-how-to-create-file-share?tabs=azure-portal)
   
-  ![FileShare](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/FileShare.png)
+  ![FileShare](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/FileShare.png)
 
 12. Create an Azure Container App: [Quickstart: Deploy an existing container image with the Azure CLI](https://docs.microsoft.com/azure/container-apps/get-started-existing-container-image?tabs=bash&pivots=container-apps-public-registry)
 
