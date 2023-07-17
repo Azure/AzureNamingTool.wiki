@@ -8,7 +8,7 @@ This process will allow you to deploy the Azure Naming Tool using Docker in your
 ## Steps
 1. Scroll up to the top, left corner of this page.
 2. Click on the **AzureNamingTool** link to open the root of this repository.
-3. In the right mean, select the desired **Release**.
+3. In the right menu, select the desired **Release**.
 > <br />**NOTE:**<br />
 > It is recommended to use the **Latest Stable Release**.<br /><br />
 4. Under Assets, select desired file.
