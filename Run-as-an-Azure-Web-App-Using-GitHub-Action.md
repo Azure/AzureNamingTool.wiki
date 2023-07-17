@@ -29,11 +29,11 @@ At a high level, this is the installation process:<br />
 5. Click the green **<>Code** button
 6. Click the **.github/workflows** link.
 
-  ![Run as Azure Web App 1](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/RunAsWebApp1.png)
+  ![Run as Azure Web App 1](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/RunAsWebApp1.png)
 
 7. Click the **.deploy-azure-naming-tool-to-azure-webapps-dotnet-core.yml** link.
 
-  ![Run as Azure Web App 2](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/RunAsWebApp2.png)
+  ![Run as Azure Web App 2](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/RunAsWebApp2.png)
 
 8. Review the instructions for creating the required GitHub secrets.
 
@@ -53,7 +53,7 @@ For an automated deployment of a Web App, utilize the button below and fill in t
 2. For the **Publish** option, select **Code**.
 3. For the **Runtime stack**, select **.NET 6**.
 
-  ![Web App Basics](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/WebAppInstallation1.png)
+  ![Web App Basics](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/WebAppInstallation1.png)
 
 4. Download the **Publish Profile** for use within the GitHub Action secret.
 
@@ -63,7 +63,7 @@ Get-AzWebApp -Name <webappname> | Get-AzWebAppPublishingProfile -OutputFile <fil
 
 ** OR **
 
-![Web App Details](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/WebAppInstallation2.png)
+![Web App Details](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/WebAppInstallation2.png)
 <br /><br />
 ***
 ### 3. Enable Azure Web App Authentication
@@ -74,7 +74,7 @@ Get-AzWebApp -Name <webappname> | Get-AzWebAppPublishingProfile -OutputFile <fil
 4. Enter the desired **Name**. All other options can be left as default.
 5. Click **Add**.
 
-  ![Web App Authentication](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/WebAppAuthentication1.png)
+  ![Web App Authentication](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/WebAppAuthentication1.png)
 
 <br /><br />
 ***
@@ -120,7 +120,7 @@ az ad sp create-for-rbac --name "[YOUR CREDENTIAL NAME - ENTER ANY VALUE]" --rol
 12. Enter **AZURE_CREDENTIALS** as the **Name**.
 13. Enter the **Azure Web App Credentials** JSON as the **Value**:
 
-  ![GitHub Secrets](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/GitHubActionInstallation1.png)
+  ![GitHub Secrets](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/GitHubActionInstallation1.png)
 
 <br /><br />
 ***
@@ -132,6 +132,6 @@ az ad sp create-for-rbac --name "[YOUR CREDENTIAL NAME - ENTER ANY VALUE]" --rol
 4. Click **Run workflow**.
 5. Confirm the workflow completes successfully.
 
-  ![GitHub Workflow](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/GitHubActionInstallation2.png)
+  ![GitHub Workflow](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/GitHubActionInstallation2.png)
 
 6. Access your Azure Web App to confirm the site is successfully deployed.
