@@ -1,4 +1,4 @@
-<img src="/mspnp/AzureNamingTool/blob/main/wwwroot/images/AzureNamingToolLogo.png?raw=true" alt="Image representing the Azure Naming Tool" title="Azure Naming Tool" height="150"/>
+<img src="/mspnp/AzureNamingTool/blob/main/src/wwwroot/images/AzureNamingToolLogo.png?raw=true" alt="Image representing the Azure Naming Tool" title="Azure Naming Tool" height="150"/>
 
 >
 >Want to know about the latest news and features? Follow us on Twitter!
@@ -29,7 +29,7 @@ Check out [Bryan Soltis'](https://github.com/BryanSoltis) blog here: [Deep Divin
 ## Azure Academy Video
 [Dean Cefola](https://github.com/DeanCefola) with [Azure Academy](https://www.youtube.com/c/AzureAcademy) made a great overview video. Click the image below to view the video on installing and configuring the tool as a container.
 
-[![Azure Academy Overview Video](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/AzureAcademyVideo.png)](https://youtu.be/Ztmxx_KhZdE)
+[![Azure Academy Overview Video](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/AzureAcademyVideo.png)](https://youtu.be/Ztmxx_KhZdE)
 
 
 ## Project Structure
@@ -61,7 +61,7 @@ The following are important notes/aspects of the Azure Naming Tool:
 * The API requires an API Key for all executions. A default API Key (guid) will be generated on first launch. This value can be updated in the Admin section.
 * On the first launch, the application will prompt for the Admin password to be set.
 
-  ![Admin Password Prompt](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/AdminPasswordPrompt.png)
+  ![Admin Password Prompt](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/AdminPasswordPrompt.png)
 
 ## Pages
 
@@ -69,22 +69,22 @@ The following are important notes/aspects of the Azure Naming Tool:
 
 The Home Page provides an overview of the tool and the components.
 
-![Home Page](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/HomePage.png)
+![Home Page](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/HomePage.png)
 
 ### Configuration
 
 The Configuration Page shows the current Name Generation configuration. This page also provides an Admin section for updating the configuration.
 
-![Configuration Page](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/ConfigurationPage.png)
+![Configuration Page](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/ConfigurationPage.png)
 
 ### Reference
 
 The Reference Page provides examples for each type of Azure resource. The example values do not include any excluded naming components. Optional components are always displayed and are identified below the example. Since unique names are only required at specific scopes, the examples provided are only generated for the scopes above the resource scope: resource group, resource group & region, region, global, subscription, and tenant.
 
-![Reference Page](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/ReferencePage.png)
+![Reference Page](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/ReferencePage.png)
 
 ### Generate
 
 The Generate Page provides a dropdown menu to select an Azure resource. Once a resource is selected, naming component options are provided. Read-only components, like the value for a resource type or organization, cannot be changed. Optional components, if left blank, will be null and not shown in the output. Required components do not allow a null value, and the first value in the array is set as the default.
 
-![Generate Page](/mspnp/AzureNamingTool/blob/main/wwwroot/Screenshots/GeneratePage1.png)
+![Generate Page](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/GeneratePage1.png)
