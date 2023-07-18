@@ -16,7 +16,7 @@ The Azure Naming Tool requires persistent storage for the configuration files wh
 3. In the right menu, select the desired **Release**.
 > <br />**NOTE:**<br />
 > It is recommended to use the **Latest Stable Release**.<br /><br />
-4. Under Assets, select desired file.
+4. Under Assets, select **AzureNamingTool.zip**.
 5. Open your Downloads folder using File Explorer.
 6. Extract the contents of the ZIP archive.
 
@@ -24,7 +24,7 @@ The Azure Naming Tool requires persistent storage for the configuration files wh
 > Validate the project files extracted successfully and match the contents in the GitHub repository.<br /><br />
 
 7. Open a **Command Prompt**.
-8. Change the directory to the **AzNamingTool** folder. For example:
+8. Change the directory to the **AzureNamingTool** folder. For example:
 
 ```cmd
 cd .\Downloads\AzureNamingTool
