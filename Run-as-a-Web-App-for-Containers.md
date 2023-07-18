@@ -17,7 +17,7 @@ The Azure Naming Tool requires persistent storage for the configuration files wh
 > <br />**NOTE:**<br />
 > It is recommended to use the **Latest Stable Release**.<br /><br />
 4. Under Assets, select **AzureNamingTool.zip**.
-5. Open your Downloads folder using File Explorer.
+5. Open your **Downloads** folder using File Explorer.
 6. Extract the contents of the ZIP archive.
 
 > <br />**NOTE:**<br />
