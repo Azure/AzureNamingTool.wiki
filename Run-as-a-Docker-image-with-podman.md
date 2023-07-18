@@ -18,7 +18,7 @@ This process will allow you to deploy the Azure Naming Tool using Docker in your
 > <br />**NOTE:**<br />
 > Validate the project files extracted successfully and match the contents in the GitHub repository.<br /><br />
 7. Open a **Command Prompt**
-8. Change the directory to the **AzNamingTool** folder. For example:
+8. Change the directory to the **AzureNamingTool** folder. For example:
 
 ```cmd
 cd .\Downloads\AzureNamingTool
