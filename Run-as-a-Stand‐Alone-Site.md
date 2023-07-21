@@ -19,7 +19,7 @@ The Azure Naming Tool can be installed as a stand-alone .NET Core application. T
 > <br />**NOTE:**<br />
 > Validate the project files extracted successfully and match the contents in the GitHub repository.<br /><br />
 7. Open a **Command Prompt** in the extracted folder
-8. Run the following **Docker command** to build the image:
+8. Run the following **dotnet** command to build the project:
 
 ```cmd
 dotnet build
