@@ -19,13 +19,7 @@ This process will allow you to deploy the Azure Naming Tool using Docker in your
 > Validate the project files extracted successfully and match the contents in the GitHub repository.<br /><br />
 
 7. Open a **Command Prompt** in the extracted folder
-8. Change the directory to the **AzureNamingTool** folder. For example:
-
-```cmd
-cd .\Downloads\AzureNamingTool
-```
-
-9. Run the following **Docker command** to build the image:
+8. Run the following **Docker command** to build the image:
 
 ```cmd
 docker build -t azurenamingtool .
@@ -34,7 +28,7 @@ docker build -t azurenamingtool .
 > <br />**NOTE:**<br />
 > Ensure the '.' is included in the command<br /><br />
 
-10. Run the following **Docker command** to create a new container and mount a new volume:
+9. Run the following **Docker command** to create a new container and mount a new volume:
 
 ```cmd
 docker run -d -p 8081:80 --mount source=azurenamingtoolvol,target=/app/settings azurenamingtool:latest
@@ -44,7 +38,7 @@ docker run -d -p 8081:80 --mount source=azurenamingtoolvol,target=/app/settings 
 > * Substitute 8081 for any port not in use on your machine
 > * You may see warnings in the command prompt regarding DataProtection and keys. These indicate that the keys are not persisted and are only local to the container instance.<br /><br />
 
-11. Access the site using the following URL: *http://localhost:8081*
+10. Access the site using the following URL: *http://localhost:8081*
   
 > <br />**NOTE:**<br />
 > Substitute 8081 for the port you used in the docker run command<br /><br />
