@@ -25,5 +25,5 @@ The Azure Naming Tool can be installed as a stand-alone .NET Core application. T
 dotnet build
 ```
   
-9. Build/Publish the .NET Core application to a deployment directory. [Publish an ASP.NET Core app to IIS](https://learn.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-6.0&tabs=visual-studio)
+9. Build/Publish the .NET Core application to a deployment directory. [Publish an ASP.NET 7 app to IIS](https://learn.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-7.0&tabs=visual-studio)
 10. In your IIS/Apache environment, create a new .NET application with the source as the deployment directory.
