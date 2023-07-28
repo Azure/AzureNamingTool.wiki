@@ -52,7 +52,7 @@ The Azure Naming Tool is a .NET 7 Blazor application with a RESTful API. The UI 
 The following are important notes/aspects of the Azure Naming Tool:
 
 * The application is designed to run as a stand-alone solution, with no internet/Azure connection.
-* The application can be run as a .NET 6 site, or as a Docker container.
+* The application can be run as a .NET 7 site, or as a Docker container.
 * The site can be hosted in any environment, including internal or in a public/private cloud.
 * The application uses local JSON files to store the configuration of the components.
 * The application requires persistent storage. A volume is required to store configuration files, if running as a container.
