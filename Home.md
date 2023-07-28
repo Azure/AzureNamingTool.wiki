@@ -34,7 +34,7 @@ Check out [Bryan Soltis'](https://github.com/BryanSoltis) blog here: [Deep Divin
 
 ## Project Structure
 
-The Azure Naming Tool is a .NET 6 Blazor application with a RESTful API. The UI consists of several pages to allow the configuration and generation of Azure Resource names. The API provides a programmatic interface for the functionality. Additionally, the application contains Docker support, allowing the site to be run as a stand-alone application or a container.
+The Azure Naming Tool is a .NET 7 Blazor application with a RESTful API. The UI consists of several pages to allow the configuration and generation of Azure Resource names. The API provides a programmatic interface for the functionality. Additionally, the application contains Docker support, allowing the site to be run as a stand-alone application or a container.
 
 ### Project Components
 
