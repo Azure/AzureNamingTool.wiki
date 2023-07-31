@@ -51,7 +51,7 @@ For an automated deployment of a Web App, utilize the button below and fill in t
 
 1. Create a new Azure Web App in the Azure portal.
 2. For the **Publish** option, select **Code**.
-3. For the **Runtime stack**, select **.NET 6**.
+3. For the **Runtime stack**, select **.NET 7**.
 
   ![Web App Basics](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/WebAppInstallation1.png)
 
