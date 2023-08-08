@@ -13,13 +13,6 @@ The Azure Naming Tool was designed to be deployed in nearly any environment. Thi
   * Integrated for continuous deployment from GitHub
 <br /><br />
 
-* [**Run as a Docker image from GitHub Packages**](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-image-from-GitHub-Packages)
-  * Simplified local deployment
-  * Pulls image from GitHub Packages
-  * Requires a Docker Engine environment
-  * Requires a storage volume mount
-<br /><br />
-
 * [**Run as a Docker image**](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-Image)
   * Ideal for local deployments
   * Requires a Docker Engine environment
