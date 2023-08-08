@@ -8,7 +8,7 @@ This process will allow you to deploy the Azure Naming Tool from GitHub Packages
 ## Steps
 1. Scroll up to the top, left corner of this page.
 2. Click on the **AzureNamingTool** link to open the root of this repository.
-3. In the right menu, select the desired **Pacakge**.
+3. In the right menu, select the desired **Package**.
 > <br />**NOTE:**<br />
 > It is recommended to use the **Latest Stable Release**.<br /><br />
 4. Copy the **Install from the command line** command
