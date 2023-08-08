@@ -4,7 +4,6 @@
    * [V3.0.0 Migration Guide](/mspnp/AzureNamingTool/wiki/v3.0.0-Repository-Migration-Instructions)
 * [Installation](/mspnp/AzureNamingTool/wiki/Installation)  
    * [Run as an Azure Web App Using GitHub Action](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Web-App-Using-GitHub-Action)
-   * [Run as a Docker Image from GitHub Packages](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-image-from-GitHub-Packages)
    * [Run as a Docker Image](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-Image)
    * [Run as a Docker image with podman](/mspnp/AzureNamingTool/wiki/Run-as-a-Docker-image-with-podman)
    * [Run as a Web App for Containers](/mspnp/AzureNamingTool/wiki/Run-as-a-Web-App-for-Containers)
