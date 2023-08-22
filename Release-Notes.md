@@ -1,4 +1,5 @@
-- [v3.0.0 (Current)](/mspnp/AzureNamingTool/wiki/v3.0.0)
+- [v3.0.1 (Current)](/mspnp/AzureNamingTool/wiki/v3.0.1)
+- [v3.0.0](/mspnp/AzureNamingTool/wiki/v3.0.0)
 - [v2.8.0](/mspnp/AzureNamingTool/wiki/v2.8.0)
 - [v2.7.0](/mspnp/AzureNamingTool/wiki/v2.7.0)
 - [v2.6.0](/mspnp/AzureNamingTool/wiki/v2.6.0)
