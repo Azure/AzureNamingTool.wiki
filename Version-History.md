@@ -1,3 +1,6 @@
+## 2023 - September
+- [v3.0.2](/mspnp/AzureNamingTool/wiki/v3.0.2)
+
 ## 2023 - August
 - [v3.0.1](/mspnp/AzureNamingTool/wiki/v3.0.1)
 - [v3.0.0](/mspnp/AzureNamingTool/wiki/v3.0.0)
