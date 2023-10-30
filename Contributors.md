@@ -33,3 +33,4 @@ Since the tool's inception, several people have contributed to the tool through 
 - William Yosmanovich
 - [@theneedyguy](https://github.com/theneedyguy)
 - [@eddieh-digitalcontrol](https://github.com/eddieh-digitalcontrol)
+- [dylan-asos](https://github.com/dylan-asos)
