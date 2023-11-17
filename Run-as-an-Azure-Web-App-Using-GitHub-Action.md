@@ -12,9 +12,7 @@ At a high level, this is the installation process:<br />
    The App Service can be created manually, or leverage the **Deploy to Azure** options below. <br /><br />
 3. [Enable Azure Web App Authentication](#3-enable-azure-web-app-authentication)<br />
    Require users to authenticate to Azure AD to access the App Service.<br /><br />
-5. [Generate Azure Web App Credentials](#4-generate-azure-web-app-credentials)<br />
-   These credentials will be used for GitHub to authenticate to your Azure subscription.<br /><br />
-5. [Create GitHub secrets](#5-create-github-secrets)<br />
+4. [Create GitHub secrets](#5-create-github-secrets)<br />
    These secrets are used by the GitHub Action to build the application in the Azure App Service.<br /><br />
 5. [Enable GitHub Action](#6-enable-github-action)<br />
    Enable automative deployment of the tool when GitHub repository is updated.<br /><br />
@@ -77,7 +75,7 @@ Get-AzWebApp -Name <webappname> | Get-AzWebAppPublishingProfile -OutputFile <fil
   ![Web App Authentication](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/WebAppAuthentication1.png)
 
 <br /><br />
-**
+***
 
 ### 4. Create GitHub Secrets
 1. In your GitHub repository, click **Settings** in the top menu.
