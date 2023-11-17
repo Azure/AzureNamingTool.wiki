@@ -77,35 +77,9 @@ Get-AzWebApp -Name <webappname> | Get-AzWebAppPublishingProfile -OutputFile <fil
   ![Web App Authentication](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/WebAppAuthentication1.png)
 
 <br /><br />
-***
+**
 
-### 4. Generate Azure Web App Credentials  
-1. In a command prompt, execute the following command to create credentials for the Azure Web App:
-
-```
-az ad sp create-for-rbac --name "[YOUR CREDENTIAL NAME - ENTER ANY VALUE]" --role contributor --scopes /subscriptions/[YOUR SUBSCRIPTION ID]/resourceGroups/[YOUR RESORUCE GROUP NAME] --sdk-auth
-```
-
-3. Copy the returned value for later use.
-
-``` JSON
-{
-  "clientId": "[YOUR CLIENT ID]",
-  "clientSecret": "[YOUR CLIENT SECRET]",
-  "subscriptionId": "[YOUR SUBSCRIPTION ID]",
-  "tenantId": "[YOUR TENANT ID]",
-  "activeDirectoryEndpointUrl": "https://login.microsoftonline.com",
-  "resourceManagerEndpointUrl": "https://management.azure.com/",
-  "activeDirectoryGraphResourceId": "https://graph.windows.net/",
-  "sqlManagementEndpointUrl": "https://management.core.windows.net:8443/",
-  "galleryEndpointUrl": "https://gallery.azure.com/",
-  "managementEndpointUrl": "https://management.core.windows.net/"
-}
-```
-<br /><br />
-***
-
-### 5. Create GitHub Secrets
+### 4. Create GitHub Secrets
 1. In your GitHub repository, click **Settings** in the top menu.
 2. Click **Secrets** in the left menu.
 3. Click **New repository secret**.
@@ -115,17 +89,13 @@ az ad sp create-for-rbac --name "[YOUR CREDENTIAL NAME - ENTER ANY VALUE]" --rol
 7. Click **New repository secret**.
 8. Enter **AZURE_WEBAPP_NAME** as the **Name**.
 9. Enter the name of your Azure Web App as the **Value**.
-10. Click **Add secret**.
-11. Click **New repository secret**.
-12. Enter **AZURE_CREDENTIALS** as the **Name**.
-13. Enter the **Azure Web App Credentials** JSON as the **Value**:
 
   ![GitHub Secrets](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/GitHubActionInstallation1.png)
 
 <br /><br />
 ***
 
-### 6. Enable GitHub Action
+### 5. Enable GitHub Action
 1. In your GitHub repository, click the **Actions** tab.
 2. Click on **I understand my workflows, go ahead and enable them**.
 3. Select the **Azure Naming Tool - Build and deploy to an Azure Web App** workflow in the left navigation. 
@@ -134,4 +104,4 @@ az ad sp create-for-rbac --name "[YOUR CREDENTIAL NAME - ENTER ANY VALUE]" --rol
 
   ![GitHub Workflow](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/GitHubActionInstallation2.png)
 
-6. Access your Azure Web App to confirm the site is successfully deployed.
+7. Access your Azure Web App to confirm the site is successfully deployed.
