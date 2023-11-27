@@ -35,3 +35,4 @@ Since the tool's inception, several people have contributed to the tool through 
 - [@eddieh-digitalcontrol](https://github.com/eddieh-digitalcontrol)
 - [dylan-asos](https://github.com/dylan-asos)
 - [wipash](https://github.com/wipash)
+- [paulschermers](https://github.com/paulschermers)
