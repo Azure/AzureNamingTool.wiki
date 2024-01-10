@@ -4,7 +4,7 @@
 * [Steps](#steps)
 
 ## Overview
-This process will allow you to deploy the Azure Naming Tool as a .NET application as an Azure Web App. This is the fastest deployment option and allows you to deploy and utilize your installation in minutes. The provided GitHub Action will deploy your repository code on every commit. This installation process provides the most secure, scalable solution for your installation.<br /><br />
+This process will allow you to deploy the Azure Naming Tool as a .NET 8 application as an Azure Web App. This is the fastest deployment option and allows you to deploy and utilize your installation in minutes. The provided GitHub Action will deploy your repository code on every commit. This installation process provides the most secure, scalable solution for your installation.<br /><br />
 At a high level, this is the installation process:<br />
 
 1. [Fork the Azure Naming Tool Repository](#1-fork-the-azure-naming-tool-repository)<br /><br />
@@ -50,7 +50,7 @@ For an automated deployment of a Web App, utilize the button below and fill in t
 -->
 1. Create a new Azure Web App in the Azure portal.
 2. For the **Publish** option, select **Code**.
-3. For the **Runtime stack**, select **.NET 7**.
+3. For the **Runtime stack**, select **.NET 8**.
 
   ![Web App Basics](/mspnp/AzureNamingTool/blob/main/src/wwwroot/Screenshots/WebAppInstallation1.png)
 
