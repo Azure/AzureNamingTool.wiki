@@ -22,7 +22,7 @@ The Azure Naming Tool can be installed as a stand-alone .NET Core application. T
 8. Run the following **dotnet** command to build/publish the project to a directory:
 
 ```cmd
-dotnet publish -c Release -o [Your Site Directory]
+dotnet publish -c Release --property:PublishDir=[Your Site Directory]
 ```
 
 11. In your IIS/Apache environment, create a new .NET application with the source as the deployment directory.
