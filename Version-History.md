@@ -1,48 +1,54 @@
-## 2024 - January
+## Overview
+This page lists the releases for the Azure Naming Tool.
+<br /><br />
+
+## Releases
+
+### 2024 - January
 - [v4.0.0](/mspnp/AzureNamingTool/wiki/v4.0.0)
 
-## 2023 - November
+### 2023 - November
 - [v3.3.0](/mspnp/AzureNamingTool/wiki/v3.3.0)
 - [v3.2.0](/mspnp/AzureNamingTool/wiki/v3.2.0)
 
-## 2023 - October
+### 2023 - October
 - [v3.1.1](/mspnp/AzureNamingTool/wiki/v3.1.1)
 
-## 2023 - September
+### 2023 - September
 - [v3.1.0](/mspnp/AzureNamingTool/wiki/v3.1.0)
 - [v3.0.2](/mspnp/AzureNamingTool/wiki/v3.0.2)
 
-## 2023 - August
+### 2023 - August
 - [v3.0.1](/mspnp/AzureNamingTool/wiki/v3.0.1)
 - [v3.0.0](/mspnp/AzureNamingTool/wiki/v3.0.0)
 
-## 2023 - June
+### 2023 - June
 - [v2.8.0](/mspnp/AzureNamingTool/wiki/v2.8.0)
 
-## 2023 - April
+### 2023 - April
 - [v2.7.0](/mspnp/AzureNamingTool/wiki/v2.7.0)
 - [v2.6.0](/mspnp/AzureNamingTool/wiki/v2.6.0)
 
-## 2023 - February
+### 2023 - February
 - [v2.5.0](/mspnp/AzureNamingTool/wiki/v2.5.0)
 
-## 2023 - January
+### 2023 - January
 - [v2.4.0](/mspnp/AzureNamingTool/wiki/v2.4.0)
 
-## 2022 - December
+### 2022 - December
 - [v2.3.2](/mspnp/AzureNamingTool/wiki/v2.3.2)
 
-## 2022 - November
+### 2022 - November
 - [v2.3.1](/mspnp/AzureNamingTool/wiki/v2.3.1)
 
-## 2022 - October
+### 2022 - October
 - [v2.3.0](/mspnp/AzureNamingTool/wiki/v2.3.0)
 
-## 2022 - September
+### 2022 - September
 - [v2.2.0](/mspnp/AzureNamingTool/wiki/v2.2.0)
 
-## 2022 - August
+### 2022 - August
 - [v2.1.0](/mspnp/AzureNamingTool/wiki/v2.1.0)
 
-## 2022 - June
+### 2022 - June
 - [v2.0.0](/mspnp/AzureNamingTool/wiki/v2.0.0)
