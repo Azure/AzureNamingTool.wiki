@@ -2,10 +2,9 @@
 * [Choosing an Installation Option](/mspnp/AzureNamingTool/wiki/Installation)
 * [Overview]($overview)
 * [Steps](#steps)
-<br />
-## Overview
+
+## Overview 
 The Azure Naming Tool requires persistent storage for the configuration files when run as a container. The following processes will explain how to create this volume for your Azure App Service Container. All configuration JSON files will be stored in the volume to ensure the configuration is persisted.
-<br />
 <br />
 
 > <br />**NOTE:**<br />
