@@ -1,5 +1,5 @@
 ## Overview
-This page details some common questions/answers for the Azure Naming Tool.
+This page details frequently asked questions for the Azure Naming Tool.
 <br /><br />
 
 ## Questions & Answers
