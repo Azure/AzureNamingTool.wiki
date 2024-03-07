@@ -8,6 +8,8 @@ Since the tool's inception, several people have contributed to the tool through 
 - Dan Jones
 - [Dean Cefola](https://github.com/DeanCefola)
 - [Dom Allen](https://github.com/dominicallen)
+- [dylan-asos](https://github.com/dylan-asos)
+- [@eddieh-digitalcontrol](https://github.com/eddieh-digitalcontrol)
 - [Fletcher Kelly](https://github.com/fskelly)
 - Jambanna Majjigi
 - [Jason Masten](https://github.com/jamasten)
@@ -21,6 +23,7 @@ Since the tool's inception, several people have contributed to the tool through 
 - [Laura Hutchcroft](https://github.com/lmhutch)
 - Mariojose Palma
 - Nikki Haase
+- [paulschermers](https://github.com/paulschermers)
 - [Purna Chandra Panda](https://github.com/PurnaChandraPanda)
 - [Rafael Fern�ndez](https://github.com/rfernandezdo)
 - [Rajmani Patel](https://github.com/rajmanipatel)
@@ -28,12 +31,8 @@ Since the tool's inception, several people have contributed to the tool through 
 - [Sherri Babylon](https://github.com/shbabylo)
 - Sijin Kumar Valiya Parambath
 - [Stephen Sumner](https://github.com/stephen-sumner)
+- [@theneedyguy](https://github.com/theneedyguy)
 - [Tim Sweatman](https://github.com/tsweatman)
 - [Will Eastbury](https://github.com/WillEastbury)
 - William Yosmanovich
-- [@theneedyguy](https://github.com/theneedyguy)
-- [@eddieh-digitalcontrol](https://github.com/eddieh-digitalcontrol)
-- [dylan-asos](https://github.com/dylan-asos)
 - [wipash](https://github.com/wipash)
-- [paulschermers](https://github.com/paulschermers)
-- [dylan-asos](https://github.com/dylan-asos)
