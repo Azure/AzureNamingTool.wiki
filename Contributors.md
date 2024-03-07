@@ -9,7 +9,7 @@ Since the tool's inception, several people have contributed to the tool through 
 - [Dean Cefola](https://github.com/DeanCefola)
 - [Dom Allen](https://github.com/dominicallen)
 - [dylan-asos](https://github.com/dylan-asos)
-- [@eddieh-digitalcontrol](https://github.com/eddieh-digitalcontrol)
+- [eddieh-digitalcontrol](https://github.com/eddieh-digitalcontrol)
 - [Fletcher Kelly](https://github.com/fskelly)
 - Jambanna Majjigi
 - [Jason Masten](https://github.com/jamasten)
