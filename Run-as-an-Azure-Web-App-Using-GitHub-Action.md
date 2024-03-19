@@ -106,5 +106,5 @@ Get-AzWebApp -Name <webappname> | Get-AzWebAppPublishingProfile -OutputFile <fil
 7. Access your Azure Web App to confirm the site is successfully deployed.
 
 > <br />**NOTE:**<br />
-> If your website does not load, check the configuration to ensure the **dontnet AzureNamingTool.dll** command is set on startup.<br /><br />
+> If your website does not load, check the configuration to ensure the **dotnet AzureNamingTool.dll** command is set on startup.<br /><br />
 > ![image](https://github.com/mspnp/AzureNamingTool/assets/13591910/736c3bd6-b5db-4cba-82be-2ad051182e23)
