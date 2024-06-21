@@ -5,6 +5,9 @@ Since the tool's inception, several people have contributed to the tool through 
 - [Bo](https://github.com/stroborobo)
 - [Brian McKeiver](https://github.com/mcbeev)
 - [Bryan Soltis](https://github.com/bryansoltis)
+- [benverhees](https://github.com/benverhees)
+- [captainhook](https://github.com/captainhook)
+- [ciprianglg](https://github.com/ciprianglg)
 - Dan Jones
 - [Dean Cefola](https://github.com/DeanCefola)
 - [Dom Allen](https://github.com/dominicallen)
@@ -33,6 +36,7 @@ Since the tool's inception, several people have contributed to the tool through 
 - [Stephen Sumner](https://github.com/stephen-sumner)
 - [@theneedyguy](https://github.com/theneedyguy)
 - [Tim Sweatman](https://github.com/tsweatman)
+- [Veers01](https://github.com/Veers01)
 - [Will Eastbury](https://github.com/WillEastbury)
 - William Yosmanovich
 - [wipash](https://github.com/wipash)
