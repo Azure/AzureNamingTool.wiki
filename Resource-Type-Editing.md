@@ -12,7 +12,7 @@ This field details the Azure service resourceProvider, service, and (sometimes) 
 
 All Resource Types contain a resourceProvider / service and the Aure Naming Tool requires the data in the following format:
 
-`[resourceProvider]/[service]/[feature ]....`
+`[resourceProvider]/[service]/[feature]....`
 
 `Example: ApiManagement/service/backends`
 
