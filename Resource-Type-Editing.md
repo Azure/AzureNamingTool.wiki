@@ -25,8 +25,38 @@ This field contains optional properties for the Resource Type. The Azure Naming 
 `Example: "property": "Linux"`
 
 ### Minimum Length ###
-This field specifies the minimum length for generated names for the Resource Type. 
+This field specifies the minimum length for generated names for the Resource Type name. 
 
 ### Maximum Length ###
-This field specifies the maximum length for generated names for the Resource Type. 
+This field specifies the maximum length for generated names for the Resource Type name. 
 
+### Apply Delimiter ###
+This setting determines if the current tool delimiter will be included in the name generation process. 
+
+### Regex ###
+This field contains the Regex formula used during the name generation process for the Resource Type name. 
+
+`Example: ^[a-z][a-z0-9]{2,62}$`
+
+### Scope ###
+This field contains the scope of the Resource Type. 
+
+`Example: global`
+
+### Valid Text ###
+This field provides guidance on what would qualify as valid text for the Resource Type name.
+
+### Invalid Text ###
+This field provides guidance on what would qualify as invalid text for the Resource Type name.
+
+### Invalid Text Characters ###
+This field provides guidance on what would qualify as invalid characters for the Resource Type name.
+
+### Invalid Text Characters Start ###
+This field provides guidance on what would qualify as invalid characters for the Resource Type name to start with.
+
+### Invalid Text Characters End ###
+This field provides guidance on what would qualify as invalid characters for the Resource Type name to end with.
+
+### Invalid Text Characters Consecutive ###
+This field provides guidance on what would qualify as invalid consecutive characters for the Resource Type name.
