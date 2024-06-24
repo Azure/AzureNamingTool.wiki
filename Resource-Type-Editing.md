@@ -60,3 +60,8 @@ This field provides guidance on what would qualify as invalid characters for the
 
 ### Invalid Text Characters Consecutive ###
 This field provides guidance on what would qualify as invalid consecutive characters for the Resource Type name.
+
+### Static Values ###
+This field contains static text that will be used for the name generation process for the Resource Type. This is often used in low-level resource types that should be a "standard" name for every resource.
+
+`Example: "staticValues": "ActiveDirectory"`
