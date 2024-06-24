@@ -8,11 +8,11 @@ As Resource Types are constantly changed and being added, the Azure Naming Tool 
 This article details the Resource Type metadata and it's use within the Azure Naming Tool. 
 
 ### Resource ###
-This field details the Azure service category / sub-category for the Resource Type. Often, there are multiple level of sub-categories, depending on the service and components.
+This field details the Azure service resourceProvider, service, and (sometimes) feature for the Resource Type. The feature value is not always present, as many Resource Types only have a resourceProvder and service specified. 
 
-All Resource Types contain a category/sub-category and the Aure Naming Tool requires the data in the following format:
+All Resource Types contain a resourceProvider / service and the Aure Naming Tool requires the data in the following format:
 
-`[Category Name]/[Sub-Category Name Level 1]/[Sub-Category Name Level 2]....`
+`[resourceProvider]/[service]/[feature ]....`
 
 `Example: ApiManagement/service/backends`
 
