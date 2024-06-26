@@ -46,20 +46,32 @@ This field contains the scope of the Resource Type.
 ### Valid Text ###
 This field provides guidance on what would qualify as valid text for the Resource Type name.
 
+`Example: "Alphanumerics, and hyphens. Start with letter, and end with alphanumeric."`
+
 ### Invalid Text ###
 This field provides guidance on what would qualify as invalid text for the Resource Type name.
+
+`Example: "Asterisk, number sign, ampersand, plus, colon, angle brackets, question mark."`
 
 ### Invalid Text Characters ###
 This field provides guidance on what would qualify as invalid characters for the Resource Type name.
 
+`Example: "*#&+:<>?"`
+
 ### Invalid Text Characters Start ###
 This field provides guidance on what would qualify as invalid characters for the Resource Type name to start with.
+
+`Example: "%$&*#1~"`
 
 ### Invalid Text Characters End ###
 This field provides guidance on what would qualify as invalid characters for the Resource Type name to end with.
 
+`Example: "."`
+
 ### Invalid Text Characters Consecutive ###
 This field provides guidance on what would qualify as invalid consecutive characters for the Resource Type name.
+
+`Example: "-"`
 
 ### Static Values ###
 This field contains static text that will be used for the name generation process for the Resource Type. This is often used in low-level resource types that should be a "standard" name for every resource.
