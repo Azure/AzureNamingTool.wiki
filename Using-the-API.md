@@ -5,13 +5,12 @@
 ## Overview
 The Azure Naming Tool includes a fully-functional REST API for integrating with your existing systems. The API is enabled by default and an OpenAPI definition file is included, detailing all aspects of the API. 
 
-><br />**NOTE**<br />
->The current API is very developer-focused. We will continue to improve the functionality to expose more capabilities over time. <br /><br />
+><br />**NOTED**<br />
+>- The current API is very developer-focused. We will continue to improve the functionality to expose more capabilities over time.
+>- All API calls require an API Key. This key can be found in the **Admin** section when authenticated to the site.
+>- The Azure Naming Tool uses JSON files for data storage to allow isolated deployments with no other resources required. Because of this, API calls should be throttled to ensure proper data updates/functionality. Excessive calls to the API can result in duplicated values. 
 
 This page details how to integrate thew API into your existing architecture.
-
-><br/>**NOTE**<br />
->All API calls require an API Key. This key can be found in the **Admin** section when authenticated to the site. <br /><br />
 
 ## How to use the API
 The OpenAPI definition (Swagger file) documents all the classes required to interact with the API.  The required models will vary, depending on which API function is being requested. The OpenAPI definition details the individual models required for each function. 
