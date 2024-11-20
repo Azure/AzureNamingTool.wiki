@@ -10,6 +10,7 @@
    * [Run as an Azure Container App](/mspnp/AzureNamingTool/wiki/Run-as-an-Azure-Container-App)
    * [Run as a Stand-Alone Site](/mspnp/AzureNamingTool/wiki/Run-as-a-Stand‐Alone-Site)
 * [Updating](/mspnp/AzureNamingTool/wiki/Updating)  
-* [Using the API](/mspnp/AzureNamingTool/wiki/Using-the-API)  
+* [Using the API](/mspnp/AzureNamingTool/wiki/Using-the-API)
+* [Resource Type Editing])(/mspnp/AzureNamingTool/wiki/Resource-Type-Editing)
 * [FAQ](/mspnp/AzureNamingTool/wiki/FAQs)  
 * [Contributors](/mspnp/AzureNamingTool/wiki/Contributors)  
