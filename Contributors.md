@@ -37,6 +37,7 @@ Since the tool's inception, several people have contributed to the tool through 
 - [@theneedyguy](https://github.com/theneedyguy)
 - [Tim Sweatman](https://github.com/tsweatman)
 - [Veers01](https://github.com/Veers01)
+- [vhalo](https://github.com/vhalo)
 - [Will Eastbury](https://github.com/WillEastbury)
 - William Yosmanovich
 - [wipash](https://github.com/wipash)
