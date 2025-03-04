@@ -3,6 +3,9 @@ This page lists the releases for the Azure Naming Tool.
 <br /><br />
 
 ## Releases
+### 2025 - March
+- [v4.3.1](/mspnp/AzureNamingTool/wiki/v4.3.1)
+
 ### 2024 - November
 - [v4.3.0](/mspnp/AzureNamingTool/wiki/v4.3.0)
 
