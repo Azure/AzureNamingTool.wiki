@@ -12,6 +12,6 @@
 * [Updating](/mspnp/AzureNamingTool/wiki/Updating)  
 * [Using the API](/mspnp/AzureNamingTool/wiki/Using-the-API)
 * [Resource Type Editing](/mspnp/AzureNamingTool/wiki/Resource-Type-Editing)
-* [Azure Validation Configuration](/mspnp/AzureNamingTool/wiki/Azure-Validation-Configuration)
+* [Azure Name Validation Configuration](/mspnp/AzureNamingTool/wiki/Azure-Name-Validation-Configuration)
 * [FAQ](/mspnp/AzureNamingTool/wiki/FAQs)  
 * [Contributors](/mspnp/AzureNamingTool/wiki/Contributors)  
