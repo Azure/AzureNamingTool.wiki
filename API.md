@@ -8,7 +8,7 @@ Welcome to the Azure Naming Tool API documentation. The API provides programmati
 
 ### API Version 2.0 (Recommended)
 
-**[View Full V2 Documentation →](Using-The-API-V1)**
+**[View Full V2 Documentation →](Using-The-API-V2)**
 
 The latest API version with enhanced features, standardized responses, and Azure tenant validation.
 
@@ -197,7 +197,7 @@ API keys are managed in **Admin → API Keys** section of the Azure Naming Tool.
 ### Azure Tenant Validation
 Learn how to enable real-time Azure resource name validation in API V2:
 
-**[Azure Validation Documentation →](AZURE-VALIDATION-WIKI)**
+**[Azure Validation Documentation →](AZURE-NAME-VALIDATION-GUIDE)**
 
 ---
 
@@ -211,7 +211,7 @@ Upgrading to v5.0.0 or migrating from V1 to V2?
 ### Release Notes
 See what's new in the latest version:
 
-**[v5.0.0 Release Notes →](RELEASE-NOTES-v5.0.0)**
+**[v5.0.0 Release Notes →](v5.0.0)**
 
 ---
 
@@ -225,6 +225,6 @@ See what's new in the latest version:
 ---
 
 **Ready to get started?**
-- [API V2 Documentation →](API-V2-WIKI)
-- [API V1 Documentation →](API-V1-WIKI)
-- [Azure Validation Setup →](AZURE-VALIDATION-WIKI)
+- [API V2 Documentation →](Using-The-API-V2)
+- [API V1 Documentation →](Using-The-API-V1)
+- [Azure Validation Setup →](AZURE-NAME-VALIDATION-GUIDE)
