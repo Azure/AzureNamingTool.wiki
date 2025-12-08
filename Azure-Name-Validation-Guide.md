@@ -82,7 +82,7 @@ Choose your authentication method and follow the steps below to enable Azure Ten
      }
      ```
    - Restart container
-   - **See [Docker Wiki Guide](AZURE-VALIDATION-DOCKER-WIKI) for detailed instructions**
+   - **See [V5.0.0 Azure Name Validation Docker Guide](/mspnp/AzureNamingTool/wiki/Azure-Name-Validation-Docker-Guide) for detailed instructions**
 
 3. **For Non-Docker Deployments - Use Admin UI:**
    - Navigate to **Admin** → **Site Settings**
