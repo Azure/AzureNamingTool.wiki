@@ -8,7 +8,7 @@ Welcome to the Azure Naming Tool API documentation. The API provides programmati
 
 ### API Version 2.0 (Recommended)
 
-**[View Full V2 Documentation →](API-V2-WIKI)**
+**[View Full V2 Documentation →](Using-The-API-V1)**
 
 The latest API version with enhanced features, standardized responses, and Azure tenant validation.
 
@@ -37,7 +37,7 @@ GET /api/v2.0/ResourceTypes
 
 ### API Version 1.0 (Stable)
 
-**[View Full V1 Documentation →](API-V1-WIKI)**
+**[View Full V1 Documentation →](Using-The-API-V1)**
 
 The original, production-ready API that remains fully supported for backward compatibility.
 
