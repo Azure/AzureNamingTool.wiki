@@ -1,8 +1,5 @@
 # Azure Validation Feature
 
-**Last Updated:** November 10, 2025  
-**Version:** 5.0.0+
-
 ---
 
 ## Quick Start Guide
