@@ -325,7 +325,7 @@ Here's a complete working example with placeholder values:
 
 ## Getting Help
 
-- **Full Documentation:** [AZURE_VALIDATION_WIKI](AZURE-VALIDATION-WIKI)
+- **[V5.0.0 Azure Name Validation Guide](/mspnp/AzureNamingTool/wiki/Azure-Name-Validation-Guide)** - Setup and configuration for Azure tenant validation
 - **GitHub Issues:** [Azure Naming Tool Issues](https://github.com/mspnp/AzureNamingTool/issues)
 - **Docker Troubleshooting:** See [Docker Deployment Configuration](wiki/AZURE_VALIDATION_WIKI.md#docker-deployment-configuration)
 
