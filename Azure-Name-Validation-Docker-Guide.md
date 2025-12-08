@@ -6,7 +6,7 @@
 
 This wiki provides comprehensive step-by-step instructions for enabling Azure Tenant Name Validation in the Azure Naming Tool when running in Docker.
 
-> **Note:** For complete feature documentation, see the [Azure Validation Wiki](AZURE-VALIDATION-WIKI).
+> **Note:** For complete feature documentation, see the **[V5.0.0 Azure Name Validation Guide](/mspnp/AzureNamingTool/wiki/Azure-Name-Validation-Guide)** - Setup and configuration for Azure tenant validation.
 
 ---
 
