@@ -1,4 +1,4 @@
-# Using the Azure Naming Tool API (Version 2.0)
+# Azure Naming Tool API (Version 2.0)
 
 ## Table of Contents
 - [Overview](#overview)
