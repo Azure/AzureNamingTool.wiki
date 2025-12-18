@@ -2,7 +2,8 @@
 This page lists the release notes for the Azure Naming Tool.
 <br /><br />
 ## Release Notes
-- [v5.0.0 (Current)](/mspnp/AzureNamingTool/wiki/v5.0.0)
+- [v5.0.1 (Current)](/mspnp/AzureNamingTool/wiki/v5.0.1)
+- [v5.0.0](/mspnp/AzureNamingTool/wiki/v5.0.0)
 - [v4.3.2](/mspnp/AzureNamingTool/wiki/v4.3.2)
 - [v4.3.1](/mspnp/AzureNamingTool/wiki/v4.3.1)
 - [v4.3.0](/mspnp/AzureNamingTool/wiki/v4.3.0)
