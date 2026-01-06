@@ -5,7 +5,7 @@ As Resource Types are constantly changed and being added, the Azure Naming Tool 
 > ATTENTION
 > Resource Type settings are configured by the Azure Naming Tool team and match the Azure portal validation requirements. Overriding these values may result in invalid names for a resource.
 
-This article details the Resource Type metadata and it's use within the Azure Naming Tool. 
+This article details the Resource Type metadata and its use within the Azure Naming Tool. 
 
 ### Resource ###
 This field details the Azure service resourceProvider, service, and (sometimes) feature for the Resource Type. The feature value is not always present, as many Resource Types only have a resourceProvder and service specified. 
